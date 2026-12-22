@@ -20,7 +20,8 @@ npm run preview    # serve dist/ locally
 ```
 
 `dist/` is a static site with relative paths and can be hosted in any folder. Installing it as an app and
-offline use need HTTPS or localhost.
+offline use need HTTPS or localhost. Every push to the default branch is tested and deployed to GitHub Pages:
+<https://jibes.github.io/absolute-pitch-trainer/>
 
 ## Structure
 
